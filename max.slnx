@@ -1,0 +1,29 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="core/core.vcxproj" Id="aca621ac-e026-41b7-acc1-3c31285c283e" />
+  <Project Path="DirectXMesh/DirectXMesh_Desktop_2022_Win10.vcxproj" Id="6857f086-f6fe-4150-9ed7-7446f1c1c220" />
+  <Project Path="DirectXTex/DirectXTex_GXDK_PC_2022.vcxproj" Id="9e4d1c18-9e5e-4b35-83be-74830b9b3c34">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2023.vcxproj" Id="71ea5bcf-716b-4f1c-83ee-f1c632813886">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2024.vcxproj" Id="b0ce7ae7-76cb-4b4f-b80a-f7329bf83aaf">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2025.vcxproj" Id="40809919-8694-44d7-95b1-35ebb217eb36">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2026.vcxproj" Id="068a73e8-37de-4bd1-8061-a03dc208bf4a">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2027.vcxproj" Id="1a84e2f3-07ad-44fc-a7c7-d6eb02b3a1e9">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="max/forzatech_max_2028.vcxproj" Id="1a84e2f3-07ad-44fc-a7c7-d6eb02b3a11c">
+    <Platform Project="x64" />
+  </Project>
+</Solution>
