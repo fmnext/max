@@ -35,15 +35,18 @@ Translator plugin for importing ForzaTech 3D assets (.zip, .modelbin) into Autod
 
 ## Project setup and build
 
-This code is designed to build with Visual Studio 2022, Visual Studio 2026 or later. Use of the Windows 11 April 2025 Update SDK (22621) or later is required for Visual Studio.
+This code is designed to build with Visual Studio 2022, Visual Studio 2026 or later. Use of the latest Windows 11 SDK may be required.
 
 Necessary workloads
 * Desktop development with C++
 * Game development with C++
 
+Individual components
+* MSVC v143 VS 2022 C++ x64/x86 build tools (latest)
+
 ## Requirements
 1. [Git](https://git-scm.com/)
-2. [Visual Studio 2022](https://aka.ms/vs/17/release/vs_enterprise.exe)
+2. [Visual Studio 2026](https://aka.ms/vs/18/Stable/vs_professional.exe)
 3. [Autodesk 3ds Max SDK](https://aps.autodesk.com/developer/overview/3ds-max-api)
 4. [Qt](https://www.qt.io)
 5. [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2022)
@@ -59,6 +62,7 @@ git clone https://github.com/fmnext/max.git --recursive
 
 | Autodesk Product Year  | Qt Version |
 |-------|-----|
+| 2028 | TBA |
 | 2027 | 6.8.3 |
 | 2025 - 2026 | 6.5.3 |
 | 2024 | 5.15.2 |
@@ -66,7 +70,7 @@ git clone https://github.com/fmnext/max.git --recursive
 
 ## Build
 * Install requirements.
-* Open main solution `max.sln`.
+* Open main solution `max.slnx`.
 * Extensions > Qt VS Tools > Qt Versions > Click Autodetect, press OK and re-open solution.
 * On the toolbar, choose Release.
 * Single version: right sidebar, RMB the desired version > Build.
